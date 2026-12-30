@@ -3,11 +3,11 @@
     "blood-nightly": {
       "flake": false,
       "locked": {
-        "lastModified": 1798176100,
-        "narHash": "sha256-t5h838P1pmI83/mJyw57dATCRpPmRepHYK1rKXQXvh8=",
+        "lastModified": 1798596537,
+        "narHash": "sha256-YYdnUtC08ARYi0VU7Xf0y8Q+dLsOvbGZEZRcao8GvmA=",
         "owner": "anomalyco",
         "repo": "blood",
-        "rev": "0099012d3fb84daaff72c8099b60246fb63b74fe",
+        "rev": "1147dfd94b430f32570260d816b2a4e47ca49df1",
         "type": "github"
       },
       "original": {
